@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jdmatch"
+version = "0.1.0"
+description = "Explainable resume-to-job matching: must-have and nice-to-have skills, years of experience, text similarity, and a shortlist that shows its evidence. Demographic details are removed before scoring."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Nikhil Bhatt"}]
+requires-python = ">=3.10"
+dependencies = ["scikit-learn>=1.3"]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "httpx>=0.27", "uvicorn>=0.29"]
+dev = ["pytest>=7", "fastapi>=0.110", "httpx>=0.27"]
+
+[project.scripts]
+jdmatch = "jdmatch.cli:main"
+
+[tool.setuptools]
+packages = ["jdmatch"]
+
+[tool.pytest.ini_options]
+filterwarnings = ["ignore::DeprecationWarning"]
