@@ -1,0 +1,5 @@
+Omar F.
+
+Frontend Developer, Northwind Media (2018 - Present)
+- React, TypeScript and JavaScript single page apps
+- REST APIs, CI/CD with GitHub Actions, Docker

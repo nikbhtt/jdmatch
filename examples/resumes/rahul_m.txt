@@ -1,0 +1,10 @@
+Rahul M.
+rahul.m@example.com
+
+Data Engineer, Contoso Health (Jan 2021 - Present)
+- Python and SQL pipelines on Azure Data Factory into a Snowflake warehouse
+- PySpark jobs for claims data; Kafka consumers for event streams
+- Airflow DAGs for daily loads; Docker for local development
+
+Junior Developer, Fabrikam (Jun 2019 - Dec 2020)
+- Java services, PostgreSQL

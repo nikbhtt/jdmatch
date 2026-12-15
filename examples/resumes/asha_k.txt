@@ -1,0 +1,11 @@
+Asha K.
+asha.k@example.com | +91 98765 43210
+
+Senior Data Engineer, Northwind Retail (Mar 2020 - Present)
+- Built 40+ ETL pipelines in Python and SQL orchestrated with Apache Airflow
+- Moved batch jobs to PySpark on Databricks, cutting run time from 3 hours to 25 minutes
+- Modelled sales data in Snowflake with dbt; added data quality tests on every model
+- Packaged jobs in Docker; deployed to AWS (S3, Glue, Lambda) with Terraform
+
+Data Analyst, Bluebird Logistics (Jul 2018 - Feb 2020)
+- SQL reporting, pandas, Excel

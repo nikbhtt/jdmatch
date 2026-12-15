@@ -1,0 +1,6 @@
+Meera S.
+
+Machine Learning Engineer, Tailspin AI (Feb 2019 - Present)
+- Trained PyTorch and scikit-learn models; deployed with FastAPI and Docker
+- Built feature pipelines in Python and SQL; some PySpark
+- MLflow for experiment tracking, Kubernetes for serving

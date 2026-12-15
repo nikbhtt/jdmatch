@@ -1,0 +1,7 @@
+Priya R.
+priya.r@example.com, linkedin: https://www.linkedin.com/in/example
+
+Analytics Engineer, Proseware (Apr 2019 - Present)
+- SQL and dbt on BigQuery; Looker dashboards
+- Python for API ingestion; Airflow scheduling
+- Docker; GCP; data quality testing

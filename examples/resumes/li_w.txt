@@ -1,0 +1,9 @@
+Li W.
+
+Data Engineer, Adventure Works (Aug 2022 - Present)
+- Python ETL with Airflow into Snowflake; dbt models; SQL everywhere
+- PySpark for log processing, Docker images for every job
+- Data quality checks with Great Expectations
+
+Data Engineering Intern, Litware (Jan 2022 - Jul 2022)
+- Python scripts, SQL

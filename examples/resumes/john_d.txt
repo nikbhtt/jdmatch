@@ -1,0 +1,6 @@
+John D.
+
+BI Developer, Woodgrove Bank (2017 - 2023)
+- Power BI dashboards and Excel reports for finance
+- SQL Server stored procedures, T-SQL
+- Some Python for automating report refreshes
